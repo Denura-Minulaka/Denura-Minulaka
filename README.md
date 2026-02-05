@@ -19,7 +19,7 @@
   <tr>
     <td width="55%" valign="top">
       <h3>🚀 About Me</h3>
-      <p>I am a <b>Software Engineering Undergraduate</b> specialized in building high-availability systems and modern user experiences. My philosophy is <i>"Code is poetry, but performance is reality."</i></p>
+      <p>I am an undergraduate software engineering student at <b>NIBM</b> with hands-on experience in developing software solutions across multiple platforms. I am passionate about creating scalable and efficient systems and eager to gain real-world industry experience through continuous learning and teamwork.</p>
       <ul>
         <li>🔭 <b>Currently:</b> Architecting Microservices with <b>Spring Boot</b>.</li>
         <li>🌱 <b>Education:</b> Pursuing <b>HND in Software Engineering</b>.</li>
@@ -35,10 +35,7 @@
   </a>
 </p>
       </ul>
-    </td>
-    <td width="45%" align="center">
-       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Denura-Minulaka&layout=compact&theme=tokyonight&hide_border=true&title_color=004AAD&bg_color=0D1117" width="100%" />
-    </td>
+    
   </tr>
 </table>
 
@@ -58,7 +55,7 @@
 
 ### *Backend & Databases*
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,php,mysql,mongodb,oracle&perline=5" />
+  <img src="https://skillicons.dev/icons?i=spring,php,mysql,mongodb,oracle,aws&perline=6" />
 </p>
 
 ### *Tools & Platforms*
@@ -68,34 +65,12 @@
 
 ---
 
-## 📊 Engineering Analytics
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Denura-Minulaka&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&title_color=004AAD&bg_color=0D1117" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Denura-Minulaka&theme=tokyonight&hide_border=true&stroke=004AAD&ring=004AAD&fire=004AAD&sideNums=004AAD&bg_color=0D1117" />
-</p>
-
----
-
 ## 🏗️ Project Showcase
 ### 🔥 Featured Deployments
 | Project | Stack | Status | Link |
 | :--- | :--- | :--- | :--- |
+| **Tuition Finder** | `Full Stack` | 🟢 Live | [🚀 Explore](https://github.com/Denura-Minulaka/Tuition-finder.git) |
+| **BaasHub** | `Full Stack` | 🟢 Live | [🚀 Explore](https://github.com/Denura-Minulaka/BaasHub.git) |
+| **Pizza Mania** | `Mobile` | 📱 Prototype | [📲 Install](https://github.com/Denura-Minulaka/pizza-mania.git) |
 | **Virtual Hub** | `Tailwind` `React` | 🟢 Live | [🚀 Explore](https://github.com/Denura-Minulaka/Virtual-Website.git) |
-| **Customer MS** | `Spring Boot` `Java` | 🔒 Private API | [📂 Source](https://github.com/Denura-Minulaka/customer-ms.git) |
-| **Worker Finder** | `Full Stack` | 🛠️ Testing | [🌐 Website](https://github.com/DesanDinsanda/ead-frontend.git) |
-| **Pizza Mania** | `Mobile` | 📱 Prototype | [📲 Install](https://github.com/DesanDinsanda/Pizza-Mania.git) |
 
-### 🚧 Mission In-Progress
-> **Teacher Micro-service:** A high-concurrency tuition class finder system built with Spring Cloud.
-> [Check Repository →](https://github.com/Denura-Minulaka/teacher_ms.git)
-
----
-
-## 🎓 Career Roadmap
-
-
-```mermaid
-graph LR
-  A[2023: Logic Foundation] --> B[2024: Diploma Graduate]
-  B --> C{2025: HND Engineering}
-  style C fill:#004AAD,stroke:#fff,stroke-width:2px,color:#fff
