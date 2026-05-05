@@ -22,7 +22,7 @@
       <p>I am an undergraduate software engineering student at <b>NIBM</b> with hands-on experience in developing software solutions across multiple platforms. I am passionate about creating scalable and efficient systems and eager to gain real-world industry experience through continuous learning and teamwork.</p>
       <ul>
         <li>🔭 <b>Currently:</b> Architecting Microservices with <b>Spring Boot</b>.</li>
-        <li>🌱 <b>Education:</b> Pursuing <b>HND in Software Engineering</b>.</li>
+        <li>🌱 <b>Education:</b> Pursuing <b>BSc (Hons) in Computer Science with Artificial Intelligence</b>.</li>
         <li>💎 <b>Focus:</b> Clean Architecture, Scalability, & UX/UI.</li>
         <br/>
         📬 Connect with Me
